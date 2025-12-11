@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Confession Wall</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>Anonymous Confession Wall</header>
+
+<div class="container">
+    <h3>Write your confession:</h3>
+    <textarea id="confessionInput" placeholder="Type your confession here..."></textarea>
+    <button id="submitBtn">Submit</button>
+
+    <h3 style="margin-top:25px;">Confessions:</h3>
+    <div id="confessionList"></div>
+</div>
+
+<!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
